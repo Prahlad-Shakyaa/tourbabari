@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelTour - Switzerland Special</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Hero Section with Navigation Overlay -->
+    <section class="hero">
+        <!-- Top Navigation Bar -->
+        <div class="top-nav">
+            <div class="top-nav-container">
+                <div class="contact-info">
+                    <span><i class="fas fa-phone"></i> +977 9876543210</span>
+                    <span><i class="fas fa-envelope"></i> info@tourbabari.com</span>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navigation Bar -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#" class="logo"><img src="./images/Logo2-removebg-preview.png" alt=""></a>
+
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">Trips</a></li>
+                    <li><a href="#">Destinations</a></li>
+                    <li><a href="#">Blogs</a></li>
+                    <li><a href="#">Youtube</a></li>
+                    <li><a href="#">Contact Me</a></li>
+                </ul>
+
+                
+
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Welcome to Tour Babari</h1>
+            <h2>Explore Unforgettable Destinations, Tailored Travel Packages,<br>And Unique Cultural Experiences. Your
+                Adventure Starts Here!</h2>
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Type and hit enter">
+                <button class="search-btn">Search</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="features">
+        <div class="feature-box">
+            <img src="./icons/plane.png">
+            <h3>500+ DESTINATIONS</h3>
+            <p>Morbi leo risus, porta ac</p>
+        </div>
+
+        <div class="feature-box">
+            <img src="./icons/bestprice.png">
+            <h3>BEST PRICE GUARANTEE</h3>
+            <p>Morbi leo risus, porta ac</p>
+        </div>
+
+        <div class="feature-box">
+            <img src="./icons/customer-service.png">
+            <h3>GREAT CUSTOMER</h3>
+            <p>Morbi leo risus, porta ac</p>
+        </div>
+
+        <div class="feature-box">
+            <img src="./icons/booking.png">
+            <h3>SUPER FAST BOOKING</h3>
+            <p>Morbi leo risus, porta ac</p>
+        </div>
+    </section>
+
+    <!-- PACKAGES SECTION -->
+    <section class="packages">
+        <!-- Search Box -->
+        <div class="container">
+            <div class="packages-top">
+                <div class="search-box">
+                    <input type="text" placeholder="Keywords" />
+                    <select>
+                        <option>Activity</option>
+                        <option>Adventure</option>
+                        <option>Relax</option>
+                    </select>
+                    <select>
+                        <option>Destination</option>
+                        <option>Japan</option>
+                        <option>America</option>
+                    </select>
+                    <select>
+                        <option>Duration</option>
+                        <option>2 Days</option>
+                        <option>5 Days</option>
+                    </select>
+                    <input type="date" />
+                    <button><i class="fa fa-search"></i> Search</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Popular Packages Slider -->
+        <div class="packages-bottom">
+            <div class="container">
+                <div class="packages-bottom-header">
+                    <h2>Popular Tour Packages</h2>
+                    <a href="#">View All Tours</a>
+                </div>
+
+                <!-- Swiper -->
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide package-card">
+                            <div class="package-image">
+                                <img src="./images/banglore-goa.jpg">
+
+                                <div class="package-overlay">
+                                    <!-- New middle section -->
+                                    <div class="package-details">
+                                        <h4>Banglore to Gokarna</h4>
+
+                                        <p>Discover the best Banglore to Gokarna travel guide. Find routes, beaches,
+                                            stays & food tips for a relaxing beach escapes.</p>
+                                        <div class="details-row">
+                                            <div class="detail-item">
+                                                <span class="icon">🕒</span>
+                                                <span><strong>Walking Hours</strong><br>2–3 Hours A Day</span>
+                                            </div>
+                                            <div class="detail-item">
+                                                <span class="price"><strong>$300 / Adult</strong></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- End middle section -->
+
+                                    <div class="package-buttons">
+                                        <a href="#" class="btn book-now">Book Now</a>
+                                        <a href="#" class="btn enquiry">Enquiry</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="swiper-slide package-card">
+                            <div class="package-image">
+                                <img src="./images/banglore-udipi.png">
+
+                                <div class="package-overlay">
+                                    <!-- New middle section -->
+                                    <div class="package-details">
+                                        <h4>Banglore to Gokarna via Udipi</h4>
+                                        <p>Tour Babari presents the ultimate Bangalore to Goa trip via Udupi. Visit
+                                            temples, Malpe Beach, Murudeshwar & enjoy scenic coastal drives.</p>
+                                        <div class="details-row">
+                                            <div class="detail-item">
+                                                <span class="icon">🕒</span>
+                                                <span><strong>Walking Hours</strong><br>2–3 Hours A Day</span>
+                                            </div>
+                                            <div class="detail-item">
+                                                <span class="price"><strong>$300 / Adult</strong></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- End middle section -->
+
+                                    <div class="package-buttons">
+                                        <a href="#" class="btn book-now">Book Now</a>
+                                        <a href="#" class="btn enquiry">Enquiry</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="swiper-slide package-card">
+                            <div class="package-image">
+                                <img src="./images/banglore-munnar.avif">
+
+                                <div class="package-overlay">
+                                    <!-- New middle section -->
+                                    <div class="package-details">
+                                        <h4>Banglore to Munnar</h4>
+                                        <p>Plan your Bangalore to Munnar trip with Tour Babari. Explore tea plantations,
+                                            waterfalls, and hill views with our 3-day travel itinerary.</p>
+                                        <div class="details-row">
+                                            <div class="detail-item">
+                                                <span class="icon">🕒</span>
+                                                <span><strong>Walking Hours</strong><br>2–3 Hours A Day</span>
+                                            </div>
+                                            <div class="detail-item">
+                                                <span class="price"><strong>$300 / Adult</strong></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- End middle section -->
+
+                                    <div class="package-buttons">
+                                        <a href="#" class="btn book-now">Book Now</a>
+                                        <a href="#" class="btn enquiry">Enquiry</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="swiper-slide package-card">
+                            <div class="package-image">
+                                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=60"
+                                    alt="Lake Tahoe">
+
+                                <div class="package-overlay">
+                                    <!-- New middle section -->
+                                    <div class="package-details">
+                                        <h4>AMERICA – 2 DAYS IN LAKE TAHOE</h4>
+
+                                        <p>Discover The Best Lake Tahoe Travel Guide. Explore Scenic Views, Hiking
+                                            Trails & Activities For A Relaxing Escape.</p>
+                                        <div class="details-row">
+                                            <div class="detail-item">
+                                                <span class="icon">🕒</span>
+                                                <span><strong>Walking Hours</strong><br>2–3 Hours A Day</span>
+                                            </div>
+                                            <div class="detail-item">
+                                                <span class="price"><strong>$300 / Adult</strong></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- End middle section -->
+
+                                    <div class="package-buttons">
+                                        <a href="#" class="btn book-now">Book Now</a>
+                                        <a href="#" class="btn enquiry">Enquiry</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="swiper-slide package-card">
+                            <div class="package-image">
+                                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=60"
+                                    alt="Lake Tahoe">
+
+                                <div class="package-overlay">
+                                    <!-- New middle section -->
+                                    <div class="package-details">
+                                        <h4>AMERICA – 2 DAYS IN LAKE TAHOE</h4>
+
+                                        <p>Discover The Best Lake Tahoe Travel Guide. Explore Scenic Views, Hiking
+                                            Trails & Activities For A Relaxing Escape.</p>
+                                        <div class="details-row">
+                                            <div class="detail-item">
+                                                <span class="icon">🕒</span>
+                                                <span><strong>Walking Hours</strong><br>2–3 Hours A Day</span>
+                                            </div>
+                                            <div class="detail-item">
+                                                <span class="price"><strong>$300 / Adult</strong></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- End middle section -->
+
+                                    <div class="package-buttons">
+                                        <a href="#" class="btn book-now">Book Now</a>
+                                        <a href="#" class="btn enquiry">Enquiry</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Swiper Controls -->
+                    <!-- <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Destinations -->
+    <section class="destinations pt-80 pb-80">
+        <div class="container">
+            <h2>Popular Destinations</h2>
+            <a href="#">View All Destinations</a>
+            <p>Discover the world’s most loved destinations — from serene hills and sacred temples to vibrant cities,
+                golden beaches, and untamed wildlife adventures.
+            </p>
+        </div>
+        <div class="destination-cards">
+            <div class="card">
+                <img src="./images/banglore-goa.jpg">
+                <div class="overlay"></div>
+                <div class="info">
+                    <h4><i class="fa-solid fa-location-dot"></i> Beaches</h4>
+                    <span>5 tours</span>
+                    <a href="#" class="view-btn">VIEW ALL TOURS</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./images/cities.jpg">
+                <div class="overlay"></div>
+                <div class="info">
+                    <h4><i class="fa-solid fa-location-dot"></i>Cities</h4>
+                    <span>5 tours</span>
+                    <a href="#" class="view-btn">VIEW ALL TOURS</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./images/hills.jpg">
+                <div class="overlay"></div>
+                <div class="info">
+                    <h4><i class="fa-solid fa-location-dot"></i>Hills</h4>
+                    <span>5 tours</span>
+                    <a href="#" class="view-btn">VIEW ALL TOURS</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./images/temples.jpg">
+                <div class="overlay"></div>
+                <div class="info">
+                    <h4><i class="fa-solid fa-location-dot"></i>Temples</h4>
+                    <span>5 tours</span>
+                    <a href="#" class="view-btn">VIEW ALL TOURS</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="./images/national-parks.jpg">
+                <div class="overlay"></div>
+                <div class="info">
+                    <h4><i class="fa-solid fa-location-dot"></i>National Parks</h4>
+                    <span>5 tours</span>
+                    <a href="#" class="view-btn">VIEW ALL TOURS</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="newsletter">
+        <div class="container">
+            <div class="activities-newsletter">
+
+                <!-- Browse Tours Section -->
+                <div class="activities">
+                    <h3><i class="fas fa-sliders-h"></i> Browse Tours By Activity</h3>
+                    <div class="tour-links">
+                        <a href="#">Outdoor Activites</a>
+                        <a href="#">City Tours</a>
+                        <a href="#">Cultural & Thematic Tours</a>
+                        <a href="#">Indulgence & Luxury Tours</a>
+                        <a href="#">Family Friendly Tours</a>
+                        <a href="#">Relaxation Tours</a>
+                        <a href="#">Holiday & Seasonal Tours</a>
+                        <a href="#">Wild & Adventure Tours</a>
+                    </div>
+                </div>
+
+                <!-- Newsletter Section -->
+                <div class="newsletter">
+                    <h3><i class="fas fa-envelope"></i> Newsletter</h3>
+                    <p>Subscribe for updates & promotions</p>
+                    <form>
+                        <input type="email" placeholder="Your Email Address">
+                        <button type="submit">SUBSCRIBE</button>
+                    </form>
+                    <div class="social-icons">
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-skype"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <section class="promo-section">
+        <div class="container">
+
+            <div class="promo-content">
+                <h2>Discount <span>10–30% Off</span></h2>
+                <p>
+                    Curabitur blandit tempus porttitor. Curabitur blandit tempus porttitor.
+                    Maecenas faucibus mollis interdum. Duis mollis, est non commodo luctus,
+                    nisi erat porttitor ligula, eget lacinia odio sem nec elit.
+                </p>
+                <button>See Promotion Tours</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="articles-section pt-80 pb-80">
+        <div class="articles-header">
+            <h1>Travel Blogs</h1>
+            <a href="#">Read All Articles</a>
+        </div>
+
+        <div class="articles">
+            <div class="article-1">
+                <div class="row align-items-center">
+                    <div class="col-lg-5">
+                        <img src="./images/bali-travel-guide.jpg" alt="">
+                    </div>
+                    <div class="col-lg-7">
+                        <h4>Bali travel guide 2025: Top places & budget tips</h4>
+                        <p>Forget the clichés — the Bali Travel Guide 2025 takes you beyond postcards into the heart of
+                            paradise, where lush rice terraces meet golden beaches, ancient temples whisper history, and
+                            the island’s vibrant culture welcomes every traveler with warmth and wonder. <br><br> From
+                            sunrise hikes up Mount Batur to tranquil evenings in Ubud’s art-filled lanes, this guide
+                            uncovers the hidden gems, local flavors, and soulful experiences that make Bali more than
+                            just a destination — it’s a feeling you’ll never forget.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="article-2">
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <h4>Lakshadeep travel 2025: Best Beaches, Resorts & Activities</h4>
+                        <p>The Lakshadweep Islands stir the heart, inspire the imagination, and bring eternal joy to the
+                            soul! Do you know that beyond its turquoise lagoons and sun-kissed beaches lies a world of
+                            untouched beauty, coral gardens, and serene island life? <br><br>From snorkeling through
+                            crystal-clear waters to savoring authentic coastal cuisine and exploring hidden atolls, this
+                            Lakshadweep Travel Guide 2025 invites you to experience paradise in its purest form —
+                            tranquil, vibrant, and endlessly captivating.</p>
+                    </div>
+                    <div class="col-lg-5">
+                        <img src="./images/lakshadweep-travel-guide.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="article-2">
+                <div class="row align-items-center">
+                    <div class="col-lg-5">
+                        <img src="./images/chamba-travel-guide.jpg" alt="">
+                    </div>
+                    <div class="col-lg-7">
+                        <h4>Best tourist places in Chamba Himachal Pradesh</h4>
+                        <p>Chamba, Himachal Pradesh, peeks from behind the mountains and radiates the essence of
+                            luminous peace and eternity! The mountains cradle this ancient town in their arms, where
+                            emerald valleys meet glistening rivers and time seems to stand still. <br><br>From exploring
+                            majestic temples and vibrant local markets to trekking along pine-scented trails and soaking
+                            in the calm of nature’s embrace, this Chamba Travel Guide 2025 reveals the timeless charm of
+                            Himachal’s hidden gem — serene, spiritual, and breathtakingly beautiful.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="article-4">
+                <div class="row align-items-center">
+
+                    <div class="col-lg-7">
+                        <h4>Khonoma nagaland travel guide 2025: Eco tourism in India</h4>
+                        <p>Khonoma, Nagaland, allows travellers not to escape life, but to witness it in a completely
+                            different way altogether! When you say Khonoma, you speak of India’s first green village —
+                            where the hills echo with stories of courage, community, and coexistence with nature.
+                            <br><br>From wandering through terraced fields and traditional Angami homes to learning
+                            about sustainable living and age-old tribal customs, this Khonoma Travel Guide 2025 takes
+                            you on a soulful journey into the heart of Nagaland — where tradition thrives and nature
+                            breathes in harmony.
+                        </p>
+                    </div>
+                    <div class="col-lg-5">
+                        <img src="./images/khonoma-travel-guide.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-section py-4">
+        <div class="container">
+            <div class="row align-items-center text-white">
+                <!-- Left Side -->
+                <div class="col-lg-3 text-center py-3" style="background-color: #4668D6;">
+                    <h4 class="mb-0">Why Book With Us?</h4>
+                </div>
+
+                <!-- Right Side -->
+                <div class="col-lg-9 d-flex justify-content-around text-center py-3"
+                    style="background: linear-gradient(90deg, #4286f4, #517ee0);">
+                    <div class="why-item">
+                        <div class="why-icon mb-2">
+                            <span style="font-size: 28px;">👍</span>
+                        </div>
+                        <h6 class="fw-bold mb-1">40,000+ CUSTOMERS</h6>
+                        <p class="mb-0 small text-light">Morbi leo risus, porta ac</p>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-icon mb-2">
+                            <span style="font-size: 28px;">🏅</span>
+                        </div>
+                        <h6 class="fw-bold mb-1">AWARD WINNING</h6>
+                        <p class="mb-0 small text-light">Morbi leo risus, porta ac</p>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-icon mb-2">
+                            <span style="font-size: 28px;">🔒</span>
+                        </div>
+                        <h6 class="fw-bold mb-1">SECURE PAYMENT</h6>
+                        <p class="mb-0 small text-light">Morbi leo risus, porta ac</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <div class="footer-top pt-80">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <a href="index.html"><img src="./images/logo-w-bg.png" class="footer-logo"></a>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts — hidden in quiet valleys of meaning and untouched by the hands of grammar.</p>
+                    <div class="footer-socials">
+                        <a href="contact.html" class="footer-icons"><i
+                                class="fa-brands fa-facebook"></i></a>&nbsp;&nbsp;
+                        <a href="contact.html" class="footer-icons"><i
+                                class="fa-brands fa-instagram"></i></a>&nbsp;&nbsp;
+                        <a href="contact.html" class="footer-icons"><i class="fa-brands fa-twitter"></i></a>&nbsp;&nbsp;
+                        <a href="contact.html" class="footer-icons"><i
+                                class="fa-brands fa-whatsapp"></i></a>&nbsp;&nbsp;
+                        <a href="contact.html" class="footer-icons"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 offset-lg-1 col-md-5">
+                    <h5>Get In Touch</h5>
+                    <hr>
+                    <p>&nbsp<i class="fa-solid fa-location-dot"></i> &nbsp;Nepal</p>
+                    <a href="tel:+123456789">
+                        <p><i class="fa-solid fa-phone-volume"></i> &nbsp;+123 45678</p>
+                    </a>
+                    <a href="mailto:example@email.com">
+                        <p><i class="fa-solid fa-envelope"></i> &nbsp;mail@tourbabri.com</p>
+                    </a>
+                </div>
+                <div class="col-lg-2 col-md-3">
+                    <h5>Quick Links</h5>
+                    <hr>
+                    <a href="#">
+                        <p>Trips</p>
+                    </a>
+                    <a href="#">
+                        <p>Destinations</p>
+                    </a>
+                    <a href="#">
+                        <p>Blogs</p>
+                    </a>
+                    <a href="#">
+                        <p>Youtube</p>
+                    </a>
+                    <a href="#">
+                        <p>Contact Me</p>
+                    </a>
+                </div>
+                <div class="col-lg-2 col-md-3">
+                    <h5>Top Destinations</h5>
+                    <hr>
+                    <a href="#">
+                        <p>Banglore</p>
+                    </a>
+                    <a href="#">
+                        <p>Goa</p>
+                    </a>
+                    <a href="#">
+                        <p>Udipi</p>
+                    </a>
+                    <a href="#">
+                        <p>Munnar</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5 col-md-12">
+                    <p>Copyright <i class="fa-solid fa-copyright"></i>
+                        <script>
+                            document.write(new Date().getFullYear());
+                        </script> Construction, All rights reserved.
+                    </p>
+                </div>
+                <div class="col-lg-4 offset-lg-3 col-md-12">
+                    <p>Designed & Developed by <a href="techenfield.com">Tech Enfield</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        const swiper = new Swiper(".mySwiper", {
+            slidesPerView: 3, // ensures proper width
+            spaceBetween: 20,
+            grabCursor: true,
+            freeMode: false,
+            breakpoints: {
+                0: { slidesPerView: 1 },
+                768: { slidesPerView: 2 },
+                1024: { slidesPerView: 3.5 },
+            },
+        });
+    </script>
+</body>
+
+</html>
